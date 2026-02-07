@@ -1,13 +1,14 @@
-# Agentic AI-Based Smart Traffic Signal Control Using Vision-Based Vehicle Detection
+# Smart Traffic Light
 
-A complete MS-level Agentic AI project implementing an autonomous traffic signal controller that uses camera-based vehicle detection to adaptively manage traffic flow at a four-way intersection.
+A smart and complete MS-level Agentic AI project implementing an autonomous traffic signal controller that uses camera-based vehicle detection to adaptively manage traffic flow at a four-way intersection even in emergency sitations.
 
 ## Team Members
 
 **Eligible Individuals:**
-- [Your Name] - [pranav.joshixavierite@gmail.com]
-- [Team Member 2] - [ananyasingh180600@gmail.com]
-- [Team Member 3] - [ay3140@nyu.edu]
+- [Pranav Joshi] - [pranavjoshixavierite@gmail.com]
+- [Ananya Singh] - [ananyasingh180600@gmail.com]
+- [Ayush Sharma] - [as21108@nyu.edu]
+- [Aryan Yadav] - [ay3140@nyu.edu]
 
 ## Project Overview
 
